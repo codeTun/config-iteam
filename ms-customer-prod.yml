@@ -1,7 +1,7 @@
 build:
   version: 1.0
 customers:
-  message: Welcome to DigitBank - Customers EXTERNAL HOST Prod APIs
+  message: Welcome to DigitBank - Customers GIT HOST Prod APIs
   contactDetails:
     name: Prod Elazheri Iheb
     email: prod.iheb@gmail.com
